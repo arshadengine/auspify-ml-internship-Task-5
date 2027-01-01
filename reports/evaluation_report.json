@@ -1,0 +1,1793 @@
+{
+  "task": "Task 5 (Advanced) - Netflix Trend Forecasting Model",
+  "modeling_window": {
+    "start": "2015-01-01",
+    "end": "2021-09-01",
+    "total_months": 81,
+    "test_horizon_months": 12,
+    "forecast_horizon_months": 12
+  },
+  "best_model_by_target": {
+    "All Content": "Holt-Winters (Damped)",
+    "Movie": "Holt-Winters (Damped)",
+    "TV Show": "Holt-Winters (Damped)"
+  },
+  "leaderboard_by_target": {
+    "All Content": [
+      {
+        "model_name": "Holt-Winters (Damped)",
+        "mae": 31.12,
+        "rmse": 38.59,
+        "mape_pct": 20.01,
+        "smape_pct": 18.89,
+        "r2": 0.0842,
+        "mase": 0.7848,
+        "cv_mae": 29.95,
+        "cv_rmse": 36.34,
+        "residual_std": 38.51,
+        "fit_seconds": 0.015
+      },
+      {
+        "model_name": "Gradient Boosting",
+        "mae": 35.45,
+        "rmse": 44.3,
+        "mape_pct": 20.36,
+        "smape_pct": 21.36,
+        "r2": -0.2071,
+        "mase": 0.894,
+        "cv_mae": 31.69,
+        "cv_rmse": 38.35,
+        "residual_std": 43.23,
+        "fit_seconds": 0.127
+      },
+      {
+        "model_name": "Random Forest",
+        "mae": 37.96,
+        "rmse": 45.1,
+        "mape_pct": 22.64,
+        "smape_pct": 22.77,
+        "r2": -0.2513,
+        "mase": 0.9575,
+        "cv_mae": 29.34,
+        "cv_rmse": 33.62,
+        "residual_std": 45.03,
+        "fit_seconds": 0.517
+      },
+      {
+        "model_name": "Ridge Regression",
+        "mae": 42.97,
+        "rmse": 48.31,
+        "mape_pct": 27.87,
+        "smape_pct": 25.33,
+        "r2": -0.4355,
+        "mase": 1.0838,
+        "cv_mae": 28.29,
+        "cv_rmse": 32.98,
+        "residual_std": 46.72,
+        "fit_seconds": 0.047
+      },
+      {
+        "model_name": "Seasonal Naive",
+        "mae": 44.83,
+        "rmse": 55.73,
+        "mape_pct": 26.58,
+        "smape_pct": 25.22,
+        "r2": -0.9102,
+        "mase": 1.1308,
+        "cv_mae": 31.94,
+        "cv_rmse": 40.2,
+        "residual_std": 55.47,
+        "fit_seconds": 0.0
+      }
+    ],
+    "Movie": [
+      {
+        "model_name": "Holt-Winters (Damped)",
+        "mae": 23.99,
+        "rmse": 28.83,
+        "mape_pct": 22.64,
+        "smape_pct": 22.09,
+        "r2": -0.2043,
+        "mase": 0.7695,
+        "cv_mae": 27.21,
+        "cv_rmse": 34.08,
+        "residual_std": 28.75,
+        "fit_seconds": 0.011
+      },
+      {
+        "model_name": "Random Forest",
+        "mae": 25.8,
+        "rmse": 29.84,
+        "mape_pct": 24.4,
+        "smape_pct": 23.32,
+        "r2": -0.2904,
+        "mase": 0.8276,
+        "cv_mae": 25.46,
+        "cv_rmse": 29.75,
+        "residual_std": 29.73,
+        "fit_seconds": 0.596
+      },
+      {
+        "model_name": "Gradient Boosting",
+        "mae": 25.64,
+        "rmse": 31.5,
+        "mape_pct": 24.45,
+        "smape_pct": 23.17,
+        "r2": -0.4386,
+        "mase": 0.8223,
+        "cv_mae": 28.51,
+        "cv_rmse": 33.57,
+        "residual_std": 31.33,
+        "fit_seconds": 0.09
+      },
+      {
+        "model_name": "Ridge Regression",
+        "mae": 30.75,
+        "rmse": 35.48,
+        "mape_pct": 31.28,
+        "smape_pct": 26.87,
+        "r2": -0.8251,
+        "mase": 0.9863,
+        "cv_mae": 24.42,
+        "cv_rmse": 28.03,
+        "residual_std": 32.79,
+        "fit_seconds": 0.028
+      },
+      {
+        "model_name": "Seasonal Naive",
+        "mae": 31.33,
+        "rmse": 41.89,
+        "mape_pct": 28.98,
+        "smape_pct": 25.45,
+        "r2": -1.5431,
+        "mase": 1.0051,
+        "cv_mae": 27.33,
+        "cv_rmse": 31.38,
+        "residual_std": 40.37,
+        "fit_seconds": 0.0
+      }
+    ],
+    "TV Show": [
+      {
+        "model_name": "Holt-Winters (Damped)",
+        "mae": 12.36,
+        "rmse": 15.58,
+        "mape_pct": 22.33,
+        "smape_pct": 21.91,
+        "r2": 0.1148,
+        "mase": 0.9355,
+        "cv_mae": 7.23,
+        "cv_rmse": 8.58,
+        "residual_std": 15.41,
+        "fit_seconds": 0.01
+      },
+      {
+        "model_name": "Ridge Regression",
+        "mae": 12.8,
+        "rmse": 16.23,
+        "mape_pct": 23.47,
+        "smape_pct": 22.75,
+        "r2": 0.0389,
+        "mase": 0.9691,
+        "cv_mae": 6.71,
+        "cv_rmse": 7.98,
+        "residual_std": 16.18,
+        "fit_seconds": 0.054
+      },
+      {
+        "model_name": "Random Forest",
+        "mae": 13.62,
+        "rmse": 18.15,
+        "mape_pct": 22.18,
+        "smape_pct": 24.13,
+        "r2": -0.2018,
+        "mase": 1.031,
+        "cv_mae": 6.32,
+        "cv_rmse": 8.15,
+        "residual_std": 16.55,
+        "fit_seconds": 0.416
+      },
+      {
+        "model_name": "Gradient Boosting",
+        "mae": 13.17,
+        "rmse": 18.57,
+        "mape_pct": 20.63,
+        "smape_pct": 23.16,
+        "r2": -0.2572,
+        "mase": 0.9968,
+        "cv_mae": 6.97,
+        "cv_rmse": 8.51,
+        "residual_std": 16.41,
+        "fit_seconds": 0.137
+      },
+      {
+        "model_name": "Seasonal Naive",
+        "mae": 17.33,
+        "rmse": 21.61,
+        "mape_pct": 29.0,
+        "smape_pct": 30.75,
+        "r2": -0.7026,
+        "mase": 1.3121,
+        "cv_mae": 13.72,
+        "cv_rmse": 15.71,
+        "residual_std": 20.8,
+        "fit_seconds": 0.0
+      }
+    ]
+  },
+  "backtest_by_target": {
+    "All Content": {
+      "dates": [
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09"
+      ],
+      "actual": [
+        167.0,
+        154.0,
+        169.0,
+        132.0,
+        109.0,
+        112.0,
+        188.0,
+        132.0,
+        207.0,
+        257.0,
+        178.0,
+        183.0
+      ],
+      "predictions": {
+        "Holt-Winters (Damped)": [
+          176.28,
+          166.93,
+          181.8,
+          165.74,
+          153.66,
+          170.54,
+          166.48,
+          161.25,
+          164.83,
+          170.06,
+          167.6,
+          171.86
+        ],
+        "Random Forest": [
+          184.77,
+          189.6,
+          193.0,
+          174.76,
+          141.35,
+          144.91,
+          163.95,
+          158.64,
+          151.17,
+          145.08,
+          148.51,
+          160.77
+        ],
+        "Ridge Regression": [
+          197.57,
+          211.9,
+          207.37,
+          185.39,
+          168.34,
+          171.69,
+          169.43,
+          164.38,
+          162.09,
+          164.81,
+          163.2,
+          169.43
+        ],
+        "Gradient Boosting": [
+          176.46,
+          178.85,
+          184.53,
+          162.75,
+          127.45,
+          146.13,
+          158.19,
+          153.45,
+          144.03,
+          144.39,
+          142.16,
+          153.5
+        ],
+        "Seasonal Naive": [
+          193.0,
+          255.0,
+          215.0,
+          205.0,
+          114.0,
+          137.0,
+          177.0,
+          157.0,
+          156.0,
+          146.0,
+          129.0,
+          168.0
+        ]
+      }
+    },
+    "Movie": {
+      "dates": [
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09"
+      ],
+      "actual": [
+        116.0,
+        103.0,
+        101.0,
+        96.0,
+        65.0,
+        75.0,
+        135.0,
+        94.0,
+        124.0,
+        169.0,
+        117.0,
+        118.0
+      ],
+      "predictions": {
+        "Holt-Winters (Damped)": [
+          123.26,
+          115.39,
+          122.75,
+          113.22,
+          98.15,
+          110.16,
+          104.79,
+          98.17,
+          99.97,
+          101.68,
+          99.06,
+          100.72
+        ],
+        "Random Forest": [
+          126.67,
+          136.49,
+          133.66,
+          117.64,
+          94.91,
+          104.91,
+          110.97,
+          105.72,
+          108.25,
+          100.91,
+          97.86,
+          105.41
+        ],
+        "Ridge Regression": [
+          138.63,
+          151.88,
+          149.2,
+          130.89,
+          115.15,
+          119.09,
+          116.8,
+          111.08,
+          111.63,
+          111.48,
+          107.16,
+          112.87
+        ],
+        "Gradient Boosting": [
+          117.38,
+          135.79,
+          139.91,
+          127.02,
+          87.09,
+          115.31,
+          119.69,
+          100.91,
+          115.58,
+          100.55,
+          83.29,
+          109.64
+        ],
+        "Seasonal Naive": [
+          128.0,
+          187.0,
+          168.0,
+          152.0,
+          72.0,
+          93.0,
+          127.0,
+          105.0,
+          115.0,
+          103.0,
+          82.0,
+          115.0
+        ]
+      }
+    },
+    "TV Show": {
+      "dates": [
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09"
+      ],
+      "actual": [
+        51.0,
+        51.0,
+        68.0,
+        36.0,
+        44.0,
+        37.0,
+        53.0,
+        38.0,
+        83.0,
+        88.0,
+        61.0,
+        65.0
+      ],
+      "predictions": {
+        "Holt-Winters (Damped)": [
+          53.18,
+          51.66,
+          57.24,
+          50.63,
+          51.86,
+          53.63,
+          55.86,
+          53.44,
+          54.83,
+          55.46,
+          53.99,
+          55.44
+        ],
+        "Random Forest": [
+          50.31,
+          52.66,
+          50.69,
+          48.27,
+          47.26,
+          47.58,
+          48.95,
+          47.22,
+          49.24,
+          46.98,
+          48.98,
+          47.38
+        ],
+        "Ridge Regression": [
+          54.82,
+          56.65,
+          58.84,
+          53.42,
+          53.55,
+          54.37,
+          52.94,
+          52.78,
+          52.35,
+          54.83,
+          56.67,
+          57.33
+        ],
+        "Gradient Boosting": [
+          51.92,
+          48.08,
+          52.95,
+          43.74,
+          43.69,
+          49.85,
+          50.29,
+          43.38,
+          43.07,
+          49.43,
+          50.5,
+          43.86
+        ],
+        "Seasonal Naive": [
+          65.0,
+          68.0,
+          47.0,
+          53.0,
+          42.0,
+          44.0,
+          50.0,
+          52.0,
+          41.0,
+          43.0,
+          47.0,
+          53.0
+        ]
+      }
+    }
+  },
+  "future_forecasts": {
+    "All Content": [
+      {
+        "date": "2021-10-01",
+        "year_month": "2021-10",
+        "horizon_step": 1,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 205.8,
+        "lower_80": 156.4,
+        "upper_80": 255.3,
+        "lower_95": 130.2,
+        "upper_95": 281.5
+      },
+      {
+        "date": "2021-11-01",
+        "year_month": "2021-11",
+        "horizon_step": 2,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 195.9,
+        "lower_80": 144.5,
+        "upper_80": 247.3,
+        "lower_95": 117.3,
+        "upper_95": 274.5
+      },
+      {
+        "date": "2021-12-01",
+        "year_month": "2021-12",
+        "horizon_step": 3,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 211.2,
+        "lower_80": 157.9,
+        "upper_80": 264.5,
+        "lower_95": 129.7,
+        "upper_95": 292.6
+      },
+      {
+        "date": "2022-01-01",
+        "year_month": "2022-01",
+        "horizon_step": 4,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 193.2,
+        "lower_80": 138.2,
+        "upper_80": 248.3,
+        "lower_95": 109.0,
+        "upper_95": 277.5
+      },
+      {
+        "date": "2022-02-01",
+        "year_month": "2022-02",
+        "horizon_step": 5,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 182.5,
+        "lower_80": 125.7,
+        "upper_80": 239.3,
+        "lower_95": 95.6,
+        "upper_95": 269.4
+      },
+      {
+        "date": "2022-03-01",
+        "year_month": "2022-03",
+        "horizon_step": 6,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 197.8,
+        "lower_80": 139.2,
+        "upper_80": 256.3,
+        "lower_95": 108.3,
+        "upper_95": 287.3
+      },
+      {
+        "date": "2022-04-01",
+        "year_month": "2022-04",
+        "horizon_step": 7,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 200.9,
+        "lower_80": 140.7,
+        "upper_80": 261.0,
+        "lower_95": 108.8,
+        "upper_95": 292.9
+      },
+      {
+        "date": "2022-05-01",
+        "year_month": "2022-05",
+        "horizon_step": 8,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 191.0,
+        "lower_80": 129.2,
+        "upper_80": 252.8,
+        "lower_95": 96.5,
+        "upper_95": 285.5
+      },
+      {
+        "date": "2022-06-01",
+        "year_month": "2022-06",
+        "horizon_step": 9,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 200.4,
+        "lower_80": 137.0,
+        "upper_80": 263.7,
+        "lower_95": 103.5,
+        "upper_95": 297.2
+      },
+      {
+        "date": "2022-07-01",
+        "year_month": "2022-07",
+        "horizon_step": 10,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 207.3,
+        "lower_80": 142.4,
+        "upper_80": 272.1,
+        "lower_95": 108.1,
+        "upper_95": 306.5
+      },
+      {
+        "date": "2022-08-01",
+        "year_month": "2022-08",
+        "horizon_step": 11,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 196.5,
+        "lower_80": 130.1,
+        "upper_80": 262.8,
+        "lower_95": 95.0,
+        "upper_95": 298.0
+      },
+      {
+        "date": "2022-09-01",
+        "year_month": "2022-09",
+        "horizon_step": 12,
+        "target": "All Content",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 201.1,
+        "lower_80": 133.3,
+        "upper_80": 268.9,
+        "lower_95": 97.4,
+        "upper_95": 304.8
+      }
+    ],
+    "Movie": [
+      {
+        "date": "2021-10-01",
+        "year_month": "2021-10",
+        "horizon_step": 1,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 136.3,
+        "lower_80": 99.4,
+        "upper_80": 173.3,
+        "lower_95": 79.8,
+        "upper_95": 192.8
+      },
+      {
+        "date": "2021-11-01",
+        "year_month": "2021-11",
+        "horizon_step": 2,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 128.5,
+        "lower_80": 90.1,
+        "upper_80": 166.9,
+        "lower_95": 69.8,
+        "upper_95": 187.2
+      },
+      {
+        "date": "2021-12-01",
+        "year_month": "2021-12",
+        "horizon_step": 3,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 136.4,
+        "lower_80": 96.6,
+        "upper_80": 176.2,
+        "lower_95": 75.5,
+        "upper_95": 197.2
+      },
+      {
+        "date": "2022-01-01",
+        "year_month": "2022-01",
+        "horizon_step": 4,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 128.7,
+        "lower_80": 87.6,
+        "upper_80": 169.9,
+        "lower_95": 65.8,
+        "upper_95": 191.7
+      },
+      {
+        "date": "2022-02-01",
+        "year_month": "2022-02",
+        "horizon_step": 5,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 115.0,
+        "lower_80": 72.6,
+        "upper_80": 157.5,
+        "lower_95": 50.1,
+        "upper_95": 179.9
+      },
+      {
+        "date": "2022-03-01",
+        "year_month": "2022-03",
+        "horizon_step": 6,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 128.7,
+        "lower_80": 84.9,
+        "upper_80": 172.4,
+        "lower_95": 61.8,
+        "upper_95": 195.5
+      },
+      {
+        "date": "2022-04-01",
+        "year_month": "2022-04",
+        "horizon_step": 7,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 131.2,
+        "lower_80": 86.2,
+        "upper_80": 176.1,
+        "lower_95": 62.4,
+        "upper_95": 199.9
+      },
+      {
+        "date": "2022-05-01",
+        "year_month": "2022-05",
+        "horizon_step": 8,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 121.9,
+        "lower_80": 75.8,
+        "upper_80": 168.1,
+        "lower_95": 51.4,
+        "upper_95": 192.5
+      },
+      {
+        "date": "2022-06-01",
+        "year_month": "2022-06",
+        "horizon_step": 9,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 127.9,
+        "lower_80": 80.6,
+        "upper_80": 175.2,
+        "lower_95": 55.5,
+        "upper_95": 200.3
+      },
+      {
+        "date": "2022-07-01",
+        "year_month": "2022-07",
+        "horizon_step": 10,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 134.3,
+        "lower_80": 85.8,
+        "upper_80": 182.7,
+        "lower_95": 60.2,
+        "upper_95": 208.4
+      },
+      {
+        "date": "2022-08-01",
+        "year_month": "2022-08",
+        "horizon_step": 11,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 126.3,
+        "lower_80": 76.8,
+        "upper_80": 175.9,
+        "lower_95": 50.5,
+        "upper_95": 202.2
+      },
+      {
+        "date": "2022-09-01",
+        "year_month": "2022-09",
+        "horizon_step": 12,
+        "target": "Movie",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 129.1,
+        "lower_80": 78.5,
+        "upper_80": 179.8,
+        "lower_95": 51.6,
+        "upper_95": 206.6
+      }
+    ],
+    "TV Show": [
+      {
+        "date": "2021-10-01",
+        "year_month": "2021-10",
+        "horizon_step": 1,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 66.7,
+        "lower_80": 46.7,
+        "upper_80": 86.7,
+        "lower_95": 36.2,
+        "upper_95": 97.2
+      },
+      {
+        "date": "2021-11-01",
+        "year_month": "2021-11",
+        "horizon_step": 2,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 65.1,
+        "lower_80": 44.4,
+        "upper_80": 85.9,
+        "lower_95": 33.4,
+        "upper_95": 96.9
+      },
+      {
+        "date": "2021-12-01",
+        "year_month": "2021-12",
+        "horizon_step": 3,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 70.8,
+        "lower_80": 49.3,
+        "upper_80": 92.3,
+        "lower_95": 37.9,
+        "upper_95": 103.6
+      },
+      {
+        "date": "2022-01-01",
+        "year_month": "2022-01",
+        "horizon_step": 4,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 63.9,
+        "lower_80": 41.6,
+        "upper_80": 86.1,
+        "lower_95": 29.9,
+        "upper_95": 97.9
+      },
+      {
+        "date": "2022-02-01",
+        "year_month": "2022-02",
+        "horizon_step": 5,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 65.1,
+        "lower_80": 42.2,
+        "upper_80": 88.1,
+        "lower_95": 30.1,
+        "upper_95": 100.2
+      },
+      {
+        "date": "2022-03-01",
+        "year_month": "2022-03",
+        "horizon_step": 6,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 66.8,
+        "lower_80": 43.2,
+        "upper_80": 90.4,
+        "lower_95": 30.7,
+        "upper_95": 102.9
+      },
+      {
+        "date": "2022-04-01",
+        "year_month": "2022-04",
+        "horizon_step": 7,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 69.1,
+        "lower_80": 44.8,
+        "upper_80": 93.4,
+        "lower_95": 31.9,
+        "upper_95": 106.2
+      },
+      {
+        "date": "2022-05-01",
+        "year_month": "2022-05",
+        "horizon_step": 8,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 66.5,
+        "lower_80": 41.6,
+        "upper_80": 91.5,
+        "lower_95": 28.4,
+        "upper_95": 104.7
+      },
+      {
+        "date": "2022-06-01",
+        "year_month": "2022-06",
+        "horizon_step": 9,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 68.2,
+        "lower_80": 42.6,
+        "upper_80": 93.8,
+        "lower_95": 29.1,
+        "upper_95": 107.3
+      },
+      {
+        "date": "2022-07-01",
+        "year_month": "2022-07",
+        "horizon_step": 10,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 68.8,
+        "lower_80": 42.6,
+        "upper_80": 95.0,
+        "lower_95": 28.7,
+        "upper_95": 108.8
+      },
+      {
+        "date": "2022-08-01",
+        "year_month": "2022-08",
+        "horizon_step": 11,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 67.0,
+        "lower_80": 40.2,
+        "upper_80": 93.8,
+        "lower_95": 26.0,
+        "upper_95": 107.9
+      },
+      {
+        "date": "2022-09-01",
+        "year_month": "2022-09",
+        "horizon_step": 12,
+        "target": "TV Show",
+        "model_name": "Holt-Winters (Damped)",
+        "predicted_titles": 68.4,
+        "lower_80": 41.0,
+        "upper_80": 95.8,
+        "lower_95": 26.5,
+        "upper_95": 110.3
+      }
+    ]
+  },
+  "combined_forecast": [
+    {
+      "date": "2021-10-01",
+      "year_month": "2021-10",
+      "horizon_step": 1,
+      "all_content_forecast": 205.8,
+      "movie_forecast": 136.3,
+      "tv_show_forecast": 66.7,
+      "lower_80": 156.4,
+      "upper_80": 255.3,
+      "lower_95": 130.2,
+      "upper_95": 281.5,
+      "projected_tv_share_pct": 32.9
+    },
+    {
+      "date": "2021-11-01",
+      "year_month": "2021-11",
+      "horizon_step": 2,
+      "all_content_forecast": 195.9,
+      "movie_forecast": 128.5,
+      "tv_show_forecast": 65.1,
+      "lower_80": 144.5,
+      "upper_80": 247.3,
+      "lower_95": 117.3,
+      "upper_95": 274.5,
+      "projected_tv_share_pct": 33.6
+    },
+    {
+      "date": "2021-12-01",
+      "year_month": "2021-12",
+      "horizon_step": 3,
+      "all_content_forecast": 211.2,
+      "movie_forecast": 136.4,
+      "tv_show_forecast": 70.8,
+      "lower_80": 157.9,
+      "upper_80": 264.5,
+      "lower_95": 129.7,
+      "upper_95": 292.6,
+      "projected_tv_share_pct": 34.2
+    },
+    {
+      "date": "2022-01-01",
+      "year_month": "2022-01",
+      "horizon_step": 4,
+      "all_content_forecast": 193.2,
+      "movie_forecast": 128.7,
+      "tv_show_forecast": 63.9,
+      "lower_80": 138.2,
+      "upper_80": 248.3,
+      "lower_95": 109.0,
+      "upper_95": 277.5,
+      "projected_tv_share_pct": 33.2
+    },
+    {
+      "date": "2022-02-01",
+      "year_month": "2022-02",
+      "horizon_step": 5,
+      "all_content_forecast": 182.5,
+      "movie_forecast": 115.0,
+      "tv_show_forecast": 65.1,
+      "lower_80": 125.7,
+      "upper_80": 239.3,
+      "lower_95": 95.6,
+      "upper_95": 269.4,
+      "projected_tv_share_pct": 36.1
+    },
+    {
+      "date": "2022-03-01",
+      "year_month": "2022-03",
+      "horizon_step": 6,
+      "all_content_forecast": 197.8,
+      "movie_forecast": 128.7,
+      "tv_show_forecast": 66.8,
+      "lower_80": 139.2,
+      "upper_80": 256.3,
+      "lower_95": 108.3,
+      "upper_95": 287.3,
+      "projected_tv_share_pct": 34.2
+    },
+    {
+      "date": "2022-04-01",
+      "year_month": "2022-04",
+      "horizon_step": 7,
+      "all_content_forecast": 200.9,
+      "movie_forecast": 131.2,
+      "tv_show_forecast": 69.1,
+      "lower_80": 140.7,
+      "upper_80": 261.0,
+      "lower_95": 108.8,
+      "upper_95": 292.9,
+      "projected_tv_share_pct": 34.5
+    },
+    {
+      "date": "2022-05-01",
+      "year_month": "2022-05",
+      "horizon_step": 8,
+      "all_content_forecast": 191.0,
+      "movie_forecast": 121.9,
+      "tv_show_forecast": 66.5,
+      "lower_80": 129.2,
+      "upper_80": 252.8,
+      "lower_95": 96.5,
+      "upper_95": 285.5,
+      "projected_tv_share_pct": 35.3
+    },
+    {
+      "date": "2022-06-01",
+      "year_month": "2022-06",
+      "horizon_step": 9,
+      "all_content_forecast": 200.4,
+      "movie_forecast": 127.9,
+      "tv_show_forecast": 68.2,
+      "lower_80": 137.0,
+      "upper_80": 263.7,
+      "lower_95": 103.5,
+      "upper_95": 297.2,
+      "projected_tv_share_pct": 34.8
+    },
+    {
+      "date": "2022-07-01",
+      "year_month": "2022-07",
+      "horizon_step": 10,
+      "all_content_forecast": 207.3,
+      "movie_forecast": 134.3,
+      "tv_show_forecast": 68.8,
+      "lower_80": 142.4,
+      "upper_80": 272.1,
+      "lower_95": 108.1,
+      "upper_95": 306.5,
+      "projected_tv_share_pct": 33.9
+    },
+    {
+      "date": "2022-08-01",
+      "year_month": "2022-08",
+      "horizon_step": 11,
+      "all_content_forecast": 196.5,
+      "movie_forecast": 126.3,
+      "tv_show_forecast": 67.0,
+      "lower_80": 130.1,
+      "upper_80": 262.8,
+      "lower_95": 95.0,
+      "upper_95": 298.0,
+      "projected_tv_share_pct": 34.7
+    },
+    {
+      "date": "2022-09-01",
+      "year_month": "2022-09",
+      "horizon_step": 12,
+      "all_content_forecast": 201.1,
+      "movie_forecast": 129.1,
+      "tv_show_forecast": 68.4,
+      "lower_80": 133.3,
+      "upper_80": 268.9,
+      "lower_95": 97.4,
+      "upper_95": 304.8,
+      "projected_tv_share_pct": 34.6
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "lag_12",
+      "display_name": "Lag 12 Months (t-12 YoY)",
+      "rf_importance": 0.193,
+      "gbr_importance": 0.3258,
+      "mean_importance": 0.2594
+    },
+    {
+      "feature": "time_idx",
+      "display_name": "Linear Trend Index (Months)",
+      "rf_importance": 0.1293,
+      "gbr_importance": 0.1753,
+      "mean_importance": 0.1523
+    },
+    {
+      "feature": "lag_3",
+      "display_name": "Lag 3 Months (t-3)",
+      "rf_importance": 0.1141,
+      "gbr_importance": 0.0889,
+      "mean_importance": 0.1015
+    },
+    {
+      "feature": "time_idx_log",
+      "display_name": "Log Growth Trend Index",
+      "rf_importance": 0.1372,
+      "gbr_importance": 0.0371,
+      "mean_importance": 0.0871
+    },
+    {
+      "feature": "lag_1",
+      "display_name": "Lag 1 Month (t-1)",
+      "rf_importance": 0.0648,
+      "gbr_importance": 0.058,
+      "mean_importance": 0.0614
+    },
+    {
+      "feature": "roll_mean_12",
+      "display_name": "12-Month Rolling Mean",
+      "rf_importance": 0.0702,
+      "gbr_importance": 0.0495,
+      "mean_importance": 0.0598
+    },
+    {
+      "feature": "roll_mean_6",
+      "display_name": "6-Month Rolling Mean",
+      "rf_importance": 0.0416,
+      "gbr_importance": 0.0451,
+      "mean_importance": 0.0433
+    },
+    {
+      "feature": "ewm_mean_3",
+      "display_name": "EWMA Momentum (alpha=0.5)",
+      "rf_importance": 0.0439,
+      "gbr_importance": 0.0394,
+      "mean_importance": 0.0417
+    },
+    {
+      "feature": "lag_2",
+      "display_name": "Lag 2 Months (t-2)",
+      "rf_importance": 0.0426,
+      "gbr_importance": 0.0287,
+      "mean_importance": 0.0356
+    },
+    {
+      "feature": "lag_6",
+      "display_name": "Lag 6 Months (t-6)",
+      "rf_importance": 0.0497,
+      "gbr_importance": 0.0083,
+      "mean_importance": 0.029
+    },
+    {
+      "feature": "roll_std_12",
+      "display_name": "12-Month Rolling Volatility",
+      "rf_importance": 0.0273,
+      "gbr_importance": 0.0279,
+      "mean_importance": 0.0276
+    },
+    {
+      "feature": "diff_1",
+      "display_name": "Month-over-Month Momentum",
+      "rf_importance": 0.0207,
+      "gbr_importance": 0.0299,
+      "mean_importance": 0.0253
+    },
+    {
+      "feature": "roll_mean_3",
+      "display_name": "3-Month Rolling Mean",
+      "rf_importance": 0.0204,
+      "gbr_importance": 0.0207,
+      "mean_importance": 0.0206
+    },
+    {
+      "feature": "roll_std_3",
+      "display_name": "3-Month Rolling Volatility",
+      "rf_importance": 0.0132,
+      "gbr_importance": 0.0191,
+      "mean_importance": 0.0162
+    },
+    {
+      "feature": "yoy_diff",
+      "display_name": "Year-over-Year Shift (t-1 vs t-12)",
+      "rf_importance": 0.0112,
+      "gbr_importance": 0.0184,
+      "mean_importance": 0.0148
+    },
+    {
+      "feature": "month_sin",
+      "display_name": "Month Seasonality (Sin)",
+      "rf_importance": 0.0061,
+      "gbr_importance": 0.0056,
+      "mean_importance": 0.0059
+    },
+    {
+      "feature": "quarter_cos",
+      "display_name": "Quarter Cycle (Cos)",
+      "rf_importance": 0.0046,
+      "gbr_importance": 0.0057,
+      "mean_importance": 0.0052
+    },
+    {
+      "feature": "is_q4",
+      "display_name": "Q4 Holiday Release Flag",
+      "rf_importance": 0.0021,
+      "gbr_importance": 0.0082,
+      "mean_importance": 0.0052
+    },
+    {
+      "feature": "month_cos",
+      "display_name": "Month Seasonality (Cos)",
+      "rf_importance": 0.0039,
+      "gbr_importance": 0.0041,
+      "mean_importance": 0.004
+    },
+    {
+      "feature": "quarter_sin",
+      "display_name": "Quarter Cycle (Sin)",
+      "rf_importance": 0.0036,
+      "gbr_importance": 0.003,
+      "mean_importance": 0.0033
+    },
+    {
+      "feature": "is_midyear_peak",
+      "display_name": "Mid-Year Surge Flag (Jun-Jul)",
+      "rf_importance": 0.0007,
+      "gbr_importance": 0.0012,
+      "mean_importance": 0.001
+    }
+  ],
+  "historical_trends": {
+    "dataset_summary": {
+      "total_rows": 8790,
+      "parsed_temporal_rows": 8790,
+      "excluded_id_columns": [
+        "show_id"
+      ],
+      "date_min": "2008-01-01",
+      "date_max": "2021-09-25",
+      "modeling_start": "2015-01",
+      "modeling_end": "2021-09",
+      "modeling_months": 81,
+      "modeling_zero_months": 0,
+      "movie_total": 6126,
+      "tv_show_total": 2664,
+      "peak_month_label": "2021-07",
+      "peak_month_count": 257,
+      "peak_year": 2019,
+      "peak_year_count": 2016,
+      "time_feature_count": 21,
+      "time_features": [
+        "time_idx",
+        "time_idx_log",
+        "month_sin",
+        "month_cos",
+        "quarter_sin",
+        "quarter_cos",
+        "is_q4",
+        "is_midyear_peak",
+        "lag_1",
+        "lag_2",
+        "lag_3",
+        "lag_6",
+        "lag_12",
+        "roll_mean_3",
+        "roll_std_3",
+        "roll_mean_6",
+        "roll_mean_12",
+        "roll_std_12",
+        "ewm_mean_3",
+        "diff_1",
+        "yoy_diff"
+      ]
+    },
+    "annual_trends": [
+      {
+        "year": 2008,
+        "total": 2,
+        "movie": 1,
+        "tv_show": 1,
+        "tv_share_pct": 50.0,
+        "yoy_growth_pct": null
+      },
+      {
+        "year": 2009,
+        "total": 2,
+        "movie": 2,
+        "tv_show": 0,
+        "tv_share_pct": 0.0,
+        "yoy_growth_pct": 0.0
+      },
+      {
+        "year": 2010,
+        "total": 1,
+        "movie": 1,
+        "tv_show": 0,
+        "tv_share_pct": 0.0,
+        "yoy_growth_pct": -50.0
+      },
+      {
+        "year": 2011,
+        "total": 13,
+        "movie": 13,
+        "tv_show": 0,
+        "tv_share_pct": 0.0,
+        "yoy_growth_pct": 1200.0
+      },
+      {
+        "year": 2012,
+        "total": 3,
+        "movie": 3,
+        "tv_show": 0,
+        "tv_share_pct": 0.0,
+        "yoy_growth_pct": -76.9
+      },
+      {
+        "year": 2013,
+        "total": 11,
+        "movie": 6,
+        "tv_show": 5,
+        "tv_share_pct": 45.5,
+        "yoy_growth_pct": 266.7
+      },
+      {
+        "year": 2014,
+        "total": 24,
+        "movie": 19,
+        "tv_show": 5,
+        "tv_share_pct": 20.8,
+        "yoy_growth_pct": 118.2
+      },
+      {
+        "year": 2015,
+        "total": 82,
+        "movie": 56,
+        "tv_show": 26,
+        "tv_share_pct": 31.7,
+        "yoy_growth_pct": 241.7
+      },
+      {
+        "year": 2016,
+        "total": 426,
+        "movie": 251,
+        "tv_show": 175,
+        "tv_share_pct": 41.1,
+        "yoy_growth_pct": 419.5
+      },
+      {
+        "year": 2017,
+        "total": 1185,
+        "movie": 836,
+        "tv_show": 349,
+        "tv_share_pct": 29.5,
+        "yoy_growth_pct": 178.2
+      },
+      {
+        "year": 2018,
+        "total": 1648,
+        "movie": 1237,
+        "tv_show": 411,
+        "tv_share_pct": 24.9,
+        "yoy_growth_pct": 39.1
+      },
+      {
+        "year": 2019,
+        "total": 2016,
+        "movie": 1424,
+        "tv_show": 592,
+        "tv_share_pct": 29.4,
+        "yoy_growth_pct": 22.3
+      },
+      {
+        "year": 2020,
+        "total": 1879,
+        "movie": 1284,
+        "tv_show": 595,
+        "tv_share_pct": 31.7,
+        "yoy_growth_pct": -6.8
+      },
+      {
+        "year": 2021,
+        "total": 1498,
+        "movie": 993,
+        "tv_show": 505,
+        "tv_share_pct": 33.7,
+        "yoy_growth_pct": -20.3
+      }
+    ],
+    "seasonality_profile": [
+      {
+        "month_num": 1,
+        "month_name": "Jan",
+        "avg_total": 104.9,
+        "avg_movie": 77.4,
+        "avg_tv_show": 27.4,
+        "seasonal_index": 0.972
+      },
+      {
+        "month_num": 2,
+        "month_name": "Feb",
+        "avg_total": 79.7,
+        "avg_movie": 54.3,
+        "avg_tv_show": 25.4,
+        "seasonal_index": 0.739
+      },
+      {
+        "month_num": 3,
+        "month_name": "Mar",
+        "avg_total": 105.7,
+        "avg_movie": 75.4,
+        "avg_tv_show": 30.3,
+        "seasonal_index": 0.98
+      },
+      {
+        "month_num": 4,
+        "month_name": "Apr",
+        "avg_total": 108.7,
+        "avg_movie": 78.3,
+        "avg_tv_show": 30.4,
+        "seasonal_index": 1.008
+      },
+      {
+        "month_num": 5,
+        "month_name": "May",
+        "avg_total": 90.0,
+        "avg_movie": 62.4,
+        "avg_tv_show": 27.6,
+        "seasonal_index": 0.835
+      },
+      {
+        "month_num": 6,
+        "month_name": "Jun",
+        "avg_total": 103.9,
+        "avg_movie": 70.1,
+        "avg_tv_show": 33.7,
+        "seasonal_index": 0.963
+      },
+      {
+        "month_num": 7,
+        "month_name": "Jul",
+        "avg_total": 118.0,
+        "avg_movie": 80.6,
+        "avg_tv_show": 37.4,
+        "seasonal_index": 1.094
+      },
+      {
+        "month_num": 8,
+        "month_name": "Aug",
+        "avg_total": 107.4,
+        "avg_movie": 73.9,
+        "avg_tv_show": 33.6,
+        "seasonal_index": 0.996
+      },
+      {
+        "month_num": 9,
+        "month_name": "Sep",
+        "avg_total": 109.3,
+        "avg_movie": 73.6,
+        "avg_tv_show": 35.7,
+        "seasonal_index": 1.014
+      },
+      {
+        "month_num": 10,
+        "month_name": "Oct",
+        "avg_total": 123.7,
+        "avg_movie": 88.2,
+        "avg_tv_show": 35.5,
+        "seasonal_index": 1.147
+      },
+      {
+        "month_num": 11,
+        "month_name": "Nov",
+        "avg_total": 116.0,
+        "avg_movie": 81.8,
+        "avg_tv_show": 34.2,
+        "seasonal_index": 1.076
+      },
+      {
+        "month_num": 12,
+        "month_name": "Dec",
+        "avg_total": 133.8,
+        "avg_movie": 89.8,
+        "avg_tv_show": 44.0,
+        "seasonal_index": 1.241
+      }
+    ],
+    "genre_trends": [
+      {
+        "year": 2015,
+        "genre": "Documentaries",
+        "count": 13
+      },
+      {
+        "year": 2015,
+        "genre": "Comedies",
+        "count": 12
+      },
+      {
+        "year": 2015,
+        "genre": "Dramas",
+        "count": 12
+      },
+      {
+        "year": 2015,
+        "genre": "International Movies",
+        "count": 10
+      },
+      {
+        "year": 2015,
+        "genre": "International TV Shows",
+        "count": 3
+      },
+      {
+        "year": 2015,
+        "genre": "Action & Adventure",
+        "count": 2
+      },
+      {
+        "year": 2016,
+        "genre": "International TV Shows",
+        "count": 85
+      },
+      {
+        "year": 2016,
+        "genre": "International Movies",
+        "count": 82
+      },
+      {
+        "year": 2016,
+        "genre": "Documentaries",
+        "count": 68
+      },
+      {
+        "year": 2016,
+        "genre": "Dramas",
+        "count": 65
+      },
+      {
+        "year": 2016,
+        "genre": "Comedies",
+        "count": 48
+      },
+      {
+        "year": 2016,
+        "genre": "Action & Adventure",
+        "count": 18
+      },
+      {
+        "year": 2017,
+        "genre": "International Movies",
+        "count": 395
+      },
+      {
+        "year": 2017,
+        "genre": "Dramas",
+        "count": 292
+      },
+      {
+        "year": 2017,
+        "genre": "Documentaries",
+        "count": 206
+      },
+      {
+        "year": 2017,
+        "genre": "International TV Shows",
+        "count": 205
+      },
+      {
+        "year": 2017,
+        "genre": "Comedies",
+        "count": 177
+      },
+      {
+        "year": 2017,
+        "genre": "Action & Adventure",
+        "count": 97
+      },
+      {
+        "year": 2018,
+        "genre": "International Movies",
+        "count": 668
+      },
+      {
+        "year": 2018,
+        "genre": "Dramas",
+        "count": 531
+      },
+      {
+        "year": 2018,
+        "genre": "Comedies",
+        "count": 297
+      },
+      {
+        "year": 2018,
+        "genre": "International TV Shows",
+        "count": 214
+      },
+      {
+        "year": 2018,
+        "genre": "Action & Adventure",
+        "count": 173
+      },
+      {
+        "year": 2018,
+        "genre": "Documentaries",
+        "count": 167
+      },
+      {
+        "year": 2019,
+        "genre": "International Movies",
+        "count": 610
+      },
+      {
+        "year": 2019,
+        "genre": "Dramas",
+        "count": 564
+      },
+      {
+        "year": 2019,
+        "genre": "Comedies",
+        "count": 420
+      },
+      {
+        "year": 2019,
+        "genre": "International TV Shows",
+        "count": 335
+      },
+      {
+        "year": 2019,
+        "genre": "Action & Adventure",
+        "count": 202
+      },
+      {
+        "year": 2019,
+        "genre": "Documentaries",
+        "count": 188
+      },
+      {
+        "year": 2020,
+        "genre": "International Movies",
+        "count": 575
+      },
+      {
+        "year": 2020,
+        "genre": "Dramas",
+        "count": 535
+      },
+      {
+        "year": 2020,
+        "genre": "Comedies",
+        "count": 416
+      },
+      {
+        "year": 2020,
+        "genre": "International TV Shows",
+        "count": 277
+      },
+      {
+        "year": 2020,
+        "genre": "Action & Adventure",
+        "count": 170
+      },
+      {
+        "year": 2020,
+        "genre": "Documentaries",
+        "count": 118
+      },
+      {
+        "year": 2021,
+        "genre": "Dramas",
+        "count": 412
+      },
+      {
+        "year": 2021,
+        "genre": "International Movies",
+        "count": 408
+      },
+      {
+        "year": 2021,
+        "genre": "Comedies",
+        "count": 299
+      },
+      {
+        "year": 2021,
+        "genre": "International TV Shows",
+        "count": 229
+      },
+      {
+        "year": 2021,
+        "genre": "Action & Adventure",
+        "count": 196
+      },
+      {
+        "year": 2021,
+        "genre": "Documentaries",
+        "count": 99
+      }
+    ],
+    "freshness_trends": [
+      {
+        "year": 2015,
+        "mean_lag_years": 1.34,
+        "median_lag_years": 0.0,
+        "fresh_within_1yr_pct": 81.7,
+        "titles": 82
+      },
+      {
+        "year": 2016,
+        "mean_lag_years": 2.95,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 65.7,
+        "titles": 426
+      },
+      {
+        "year": 2017,
+        "mean_lag_years": 3.95,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 59.7,
+        "titles": 1185
+      },
+      {
+        "year": 2018,
+        "mean_lag_years": 4.12,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 54.9,
+        "titles": 1648
+      },
+      {
+        "year": 2019,
+        "mean_lag_years": 5.27,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 51.6,
+        "titles": 2016
+      },
+      {
+        "year": 2020,
+        "mean_lag_years": 4.68,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 55.5,
+        "titles": 1879
+      },
+      {
+        "year": 2021,
+        "mean_lag_years": 5.75,
+        "median_lag_years": 1.0,
+        "fresh_within_1yr_pct": 50.8,
+        "titles": 1498
+      }
+    ]
+  }
+}
